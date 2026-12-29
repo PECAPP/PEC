@@ -61,7 +61,7 @@
     "autoprefixer": "^10.5.2",
     "eslint-config-next": "^16.2.1",
     "orval": "^8.15.0",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.3"
   }
